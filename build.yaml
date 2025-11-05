@@ -1,14 +1,14 @@
 ---
 include:
-  # Left half (wired only) - disable BLE on this build
-  - board: promicro_nrf52840
+  # Left half (wired only) - safe default
+  - board: nice_nano_v2
     shield: corne_left nice_view_adapter nice_view
     cmake-args: -DCONFIG_ZMK_BLE=n
 
   # Right half (BLE master)
-  - board: promicro_nrf52840
+  - board: nice_nano_v2
     shield: corne_right nice_view_adapter nice_view
 
   # Settings reset UF2 (optional)
-  - board: promicro_nrf52840
+  - board: nice_nano_v2
     shield: settings_reset
