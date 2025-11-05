@@ -1,13 +1,14 @@
 ---
 include:
-  # Left half (wired only) - safe default
+  # Left half — USB master (BLE enabled)
   - board: nice_nano_v2
     shield: corne_left nice_view_adapter nice_view
-    cmake-args: -DCONFIG_ZMK_BLE=n
+    cmake-args: -DCONFIG_ZMK_USB=y -DCONFIG_ZMK_BLE=y
 
-  # Right half (BLE master)
+  # Right half — BLE master/slave (wireless)
   - board: nice_nano_v2
     shield: corne_right nice_view_adapter nice_view
+    cmake-args: -DCONFIG_ZMK_BLE=y
 
   # Settings reset UF2 (optional)
   - board: nice_nano_v2
